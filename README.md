@@ -1,6 +1,5 @@
 ### Hi there, I'm Janik - aka [TronaxYT][website] 👋
 
-[![Website](https://img.shields.io/badge/tronax.xyz-up-green?style=for-the-badge)](https://tronax.xyz)
 [![Twitter Follow](https://img.shields.io/twitter/follow/Tronax?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/Tronax)
 
 ## I'm an apprentice for metalworking and Hobby developer!
