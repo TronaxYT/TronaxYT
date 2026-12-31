@@ -1,52 +1,30 @@
-### Hi there, I'm Janik - aka [TronaxYT][website] 👋
+### Hi there, I'm Janik (aka Tronax) 👋
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/Tronax?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/Tronax)
+**IT System Administrator · Linux Enthusiast · Builder of Lean Tools**
 
-## I'm an apprentice for metalworking and Hobby developer!
-
-- 🔭 I’m currently working on a Minecraft Server!
-- 🌱 I’m currently learning Java and Python
-- ⚡ Fun fact: I love to play Minecraft
-
-### Connect with me:
-
-[<img align="left" alt="tronax.xyz" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="Tronax | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="Tronax | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="Tronax_ | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-[<img align="left" alt="TronaxYT | Twitch" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitch.svg" />][twitch]
-
-<br />
-
-### Languages and Tools:
-
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-
-
-<br />
-<br />
-
-:zap: Github Stats
-<br />
-  <img align="left" alt="TronaxYT's Github Stats" src="https://github-readme-stats.tronaxyt.vercel.app/api?username=TronaxYT&show_icons=true&hide_border=true" />
-
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
+Previously trained in metalworking before moving full-time into IT systems integration. I focus on clean infrastructure, bare-metal performance, and keeping software fast and minimal.
 
 ---
 
-[website]: https://tronax.xyz
-[twitter]: https://twitter.com/Tronax
-[youtube]: https://www.youtube.com/channel/UClY0FV2gGBNO0jHE91vUArg?view_as=subscriber
-[instagram]: https://instagram.com/tronax_
-[twitch]: https://twitch.tv/tronaxyt
+### Tech & Interests
+
+![Tech Stack](https://skillicons.dev/icons?i=linux,arch,debian,docker,go,vue,vite,cpp,qt,rust,git,bash&perline=8)
+
+- **Operating Systems:** Arch Linux & Debian
+- **Focus:** Self-hosting, networking, automation, and native desktop/web utilities
+- **Off the keyboard:** 3D printing, electronics & workshop projects, car audio, and Minecraft Java Edition (since 1.2.5)
+
+---
+
+### Connect with me
+
+[![Website](https://img.shields.io/badge/Website-janikdietz.de-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://janikdietz.de)
+[![Instagram](https://img.shields.io/badge/Instagram-@tronax__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/tronax_)
+[![YouTube](https://img.shields.io/badge/YouTube-Tronax-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UClY0FV2gGBNO0jHE91vUArg)
+[![Twitch](https://img.shields.io/badge/Twitch-TronaxYT-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://twitch.tv/tronaxyt)
+
+---
+
+### GitHub Stats
+
+![TronaxYT's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TronaxYT&show_icons=true&hide_border=true&theme=tokyonight)
