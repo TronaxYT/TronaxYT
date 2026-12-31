@@ -18,7 +18,7 @@ Previously trained in metalworking before moving full-time into IT systems integ
 
 ### Connect with me
 
-[![Website](https://img.shields.io/badge/Website-janikdietz.de-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://janikdietz.de)
+[![Website](https://img.shields.io/badge/Website-tronax.dev-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://tronax.dev)
 [![Instagram](https://img.shields.io/badge/Instagram-@tronax__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/tronax_)
 [![YouTube](https://img.shields.io/badge/YouTube-Tronax-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UClY0FV2gGBNO0jHE91vUArg)
 [![Twitch](https://img.shields.io/badge/Twitch-TronaxYT-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://twitch.tv/tronaxyt)
