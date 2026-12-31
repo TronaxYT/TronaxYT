@@ -24,7 +24,3 @@ Previously trained in metalworking before moving full-time into IT systems integ
 [![Twitch](https://img.shields.io/badge/Twitch-TronaxYT-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://twitch.tv/tronaxyt)
 
 ---
-
-### GitHub Stats
-
-![TronaxYT's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TronaxYT&show_icons=true&hide_border=true&theme=tokyonight)
